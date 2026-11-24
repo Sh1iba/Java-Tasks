@@ -1,4 +1,4 @@
-package streamapi.task01;
+package iostreams.task01;
 
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
